@@ -1,0 +1,310 @@
+[
+ {
+  "text": "On a clear March morning in 1876,",
+  "start": 0.04,
+  "end": 3.06,
+  "f0": 1,
+  "f1": 92,
+  "segments": [
+   0,
+   1
+  ]
+ },
+ {
+  "text": "it rained meat on a Kentucky farm.",
+  "start": 3.39,
+  "end": 5.85,
+  "f0": 102,
+  "f1": 176,
+  "segments": [
+   1,
+   2
+  ]
+ },
+ {
+  "text": "Mrs Crouch was making soap on her porch when the first piece fell.",
+  "start": 6.05,
+  "end": 11.32,
+  "f0": 182,
+  "f1": 340,
+  "segments": [
+   2,
+   3
+  ]
+ },
+ {
+  "text": "Then another,",
+  "start": 11.53,
+  "end": 12.12,
+  "f0": 346,
+  "f1": 364,
+  "segments": [
+   3,
+   4
+  ]
+ },
+ {
+  "text": "and another,",
+  "start": 12.55,
+  "end": 14.7,
+  "f0": 376,
+  "f1": 441,
+  "segments": [
+   4,
+   5
+  ]
+ },
+ {
+  "text": "dropping like big red snowflakes from a cloudless sky.",
+  "start": 14.7,
+  "end": 21.15,
+  "f0": 441,
+  "f1": 635,
+  "segments": [
+   4,
+   5
+  ]
+ },
+ {
+  "text": "For several minutes,",
+  "start": 21.37,
+  "end": 23.089,
+  "f0": 641,
+  "f1": 693,
+  "segments": [
+   5,
+   6
+  ]
+ },
+ {
+  "text": "chunks of raw meat rained over her yard.",
+  "start": 23.089,
+  "end": 25.668,
+  "f0": 693,
+  "f1": 770,
+  "segments": [
+   5,
+   6
+  ]
+ },
+ {
+  "text": "Two brave men tasted a piece,",
+  "start": 25.668,
+  "end": 27.674,
+  "f0": 770,
+  "f1": 830,
+  "segments": [
+   5,
+   6
+  ]
+ },
+ {
+  "text": "and judged it mutton,",
+  "start": 27.674,
+  "end": 29.107,
+  "f0": 830,
+  "f1": 873,
+  "segments": [
+   5,
+   6
+  ]
+ },
+ {
+  "text": "or maybe venison.",
+  "start": 29.107,
+  "end": 30.54,
+  "f0": 873,
+  "f1": 916,
+  "segments": [
+   5,
+   6
+  ]
+ },
+ {
+  "text": "Scientists who tested samples found real animal tissue:",
+  "start": 30.98,
+  "end": 32.407,
+  "f0": 929,
+  "f1": 972,
+  "segments": [
+   6,
+   7
+  ]
+ },
+ {
+  "text": "muscle,",
+  "start": 32.407,
+  "end": 32.645,
+  "f0": 972,
+  "f1": 979,
+  "segments": [
+   6,
+   7
+  ]
+ },
+ {
+  "text": "cartilage,",
+  "start": 32.645,
+  "end": 33.002,
+  "f0": 979,
+  "f1": 990,
+  "segments": [
+   6,
+   7
+  ]
+ },
+ {
+  "text": "and lung.",
+  "start": 33.002,
+  "end": 33.24,
+  "f0": 990,
+  "f1": 997,
+  "segments": [
+   6,
+   7
+  ]
+ },
+ {
+  "text": "One expert declared it was not meat at all,",
+  "start": 33.42,
+  "end": 36.433,
+  "f0": 1003,
+  "f1": 1093,
+  "segments": [
+   7,
+   8
+  ]
+ },
+ {
+  "text": "but a jelly called Nostoc.",
+  "start": 36.433,
+  "end": 38.35,
+  "f0": 1093,
+  "f1": 1150,
+  "segments": [
+   7,
+   8
+  ]
+ },
+ {
+  "text": "The explanation that won came from a doctor in Louisville.",
+  "start": 38.53,
+  "end": 43.52,
+  "f0": 1156,
+  "f1": 1306,
+  "segments": [
+   8,
+   9
+  ]
+ },
+ {
+  "text": "High above the farm,",
+  "start": 43.71,
+  "end": 44.73,
+  "f0": 1311,
+  "f1": 1342,
+  "segments": [
+   9,
+   10
+  ]
+ },
+ {
+  "text": "too high to see,",
+  "start": 45.19,
+  "end": 46.97,
+  "f0": 1356,
+  "f1": 1409,
+  "segments": [
+   10,
+   11
+  ]
+ },
+ {
+  "text": "a kettle of vultures had feasted well.",
+  "start": 47.21,
+  "end": 48.07,
+  "f0": 1416,
+  "f1": 1442,
+  "segments": [
+   11,
+   12
+  ]
+ },
+ {
+  "text": "Startled,",
+  "start": 48.25,
+  "end": 48.433,
+  "f0": 1448,
+  "f1": 1453,
+  "segments": [
+   12,
+   13
+  ]
+ },
+ {
+  "text": "they did what vultures do to fly fast:",
+  "start": 48.433,
+  "end": 50.079,
+  "f0": 1453,
+  "f1": 1502,
+  "segments": [
+   12,
+   13
+  ]
+ },
+ {
+  "text": "they vomited,",
+  "start": 50.079,
+  "end": 50.811,
+  "f0": 1502,
+  "f1": 1524,
+  "segments": [
+   12,
+   13
+  ]
+ },
+ {
+  "text": "all at once.",
+  "start": 50.811,
+  "end": 51.36,
+  "f0": 1524,
+  "f1": 1541,
+  "segments": [
+   12,
+   13
+  ]
+ },
+ {
+  "text": "It was never proven.",
+  "start": 51.74,
+  "end": 52.51,
+  "f0": 1552,
+  "f1": 1575,
+  "segments": [
+   13,
+   14
+  ]
+ },
+ {
+  "text": "But to this day,",
+  "start": 52.81,
+  "end": 54.584,
+  "f0": 1584,
+  "f1": 1638,
+  "segments": [
+   14,
+   15
+  ]
+ },
+ {
+  "text": "it remains the best answer to the day it rained meat.",
+  "start": 54.584,
+  "end": 60.35,
+  "f0": 1638,
+  "f1": 1810,
+  "segments": [
+   14,
+   15
+  ]
+ }
+]
